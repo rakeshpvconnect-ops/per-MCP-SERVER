@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rakesh-tool-server": {
+      "command": "python",
+      "args": ["/FULL/PATH/TO/mcp-server/server.py"],
+      "env": {}
+    }
+  }
+}
